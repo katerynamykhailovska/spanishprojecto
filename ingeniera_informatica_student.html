@@ -1,0 +1,300 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Permanent+Marker&family=Caveat:wght@400;600&display=swap');
+  @import url('https://fonts.googleapis.com/css?family=Coiny');
+  @import url('https://fonts.googleapis.com/css?family=Averia Sans Libre');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  .pg {
+    font-family: 'Space Mono', monospace;
+    background: #0d0d1a;
+    color: #e8e8f0;
+  }
+
+  .hero {
+    padding: 3rem 2rem 2.5rem;
+    border-bottom: 2px solid #00c896;
+    position: relative;
+  }
+
+  .hand-label {
+    font-family: 'Averia Sans Libre', cursive;
+    color: #00c896;
+    font-size: 18px;
+    margin-bottom: 0.8rem;
+    transform: rotate(-1deg);
+    display: inline-block;
+  }
+
+  .hero h1 {
+    font-family: 'Coiny', cursive;
+    font-size: clamp(2rem, 7vw, 3.5rem);
+    line-height: 1.15;
+    color: #ffffff;
+    margin-bottom: 0.8rem;
+  }
+
+  .hero h1 .accent { color: #00c896; }
+
+  .hero-sub {
+    font-family: 'Averia Sans Libre', cursive;
+    font-size: 16px;
+    color: rgba(232,232,240,0.6);
+    margin-top: 0.8rem;
+  }
+
+  .ticker {
+    background: #00c896;
+    color: #0d0d1a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    padding: 6px 0;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .ticker-inner {
+    display: inline-block;
+    animation: tick 20s linear infinite;
+  }
+
+  @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  .section {
+    padding: 2.5rem 2rem;
+    border-bottom: 1px solid rgba(0,200,150,0.2);
+  }
+
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 1.2rem;
+  }
+
+  .sec-num {
+    font-size: 11px;
+    color: #00c896;
+    letter-spacing: 0.15em;
+  }
+
+  .sec-title {
+    font-family: 'Coiny', cursive;
+    font-size: 1.4rem;
+    color: #ffffff;
+    line-height: 1.2;
+  }
+
+  p, li {
+    font-size: 13px;
+    line-height: 1.85;
+    color: rgba(232,232,240,0.7);
+  }
+
+  .sticky {
+    background: #1e1a00;
+    border: 1px solid #ffdd57;
+    border-radius: 2px;
+    padding: 1rem 1.2rem;
+    margin-top: 1.2rem;
+    font-family: 'Averia Sans Libre', cursive;
+    font-size: 16px;
+    color: #ffdd57;
+    line-height: 1.7;
+    transform: rotate(0.5deg);
+    display: inline-block;
+    max-width: 520px;
+  }
+
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 1.2rem;
+  }
+
+  .tag {
+    border: 1px solid rgba(0,200,150,0.5);
+    border-radius: 3px;
+    padding: 6px 12px;
+    font-size: 12px;
+    color: #00c896;
+    font-family: 'Averia Sans Libre', cursive;
+    font-size: 15px;
+  }
+
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 10px;
+    margin-top: 1.2rem;
+  }
+
+  .skill {
+    border: 1px dashed rgba(0,200,150,0.4);
+    border-radius: 6px;
+    padding: 10px 12px;
+    font-family: 'Averia Sans Libre', cursive;
+    font-size: 16px;
+    color: #e8e8f0;
+  }
+
+  .skill small {
+    display: block;
+    font-family: 'Averia Sans Libre', monospace;
+    font-size: 10px;
+    color: rgba(232,232,240,0.4);
+    margin-top: 2px;
+  }
+
+  .steps { margin-top: 1.2rem; display: flex; flex-direction: column; gap: 10px; }
+
+  .step { display: flex; gap: 12px; align-items: flex-start; }
+
+  .step-n {
+    width: 24px; height: 24px;
+    border: 1px solid #00c896;
+    border-radius: 50%;
+    font-size: 11px;
+    color: #00c896;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .step p { margin: 0; }
+
+  .quote {
+    border-left: 3px solid #00c896;
+    padding: 1rem 1.5rem;
+    margin: 1.2rem 0;
+    font-family: 'Averia Sans Libre', cursive;
+    font-size: 17px;
+    color: rgba(232,232,240,0.85);
+    line-height: 1.7;
+  }
+
+  .future-box {
+    border: 1px solid #00c896;
+    border-radius: 6px;
+    padding: 1.5rem;
+    margin-top: 1.2rem;
+    font-family: 'Averia Sans Libre', cursive;
+    font-size: 16px;
+    color: rgba(232,232,240,0.85);
+    line-height: 1.9;
+  }
+
+  .future-box .v { color: #00c896; font-weight: 600; }
+
+  .footer {
+    padding: 1.5rem 2rem;
+    font-family: 'Averia Sans Libre', cursive;
+    font-size: 15px;
+    color: rgba(232,232,240,0.35);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    border-top: 1px solid rgba(0,200,150,0.2);
+  }
+
+  .footer span { color: #00c896; }
+</style>
+
+<div class="pg">
+
+  <div class="hero">
+    <div class="hand-label">// proyecto escolar · kl. 10</div>
+    <h1>Ingeniera<br><span class="accent">Informática</span></h1>
+    <div class="hero-sub">mi profesión favorita — por qué la elegí y qué planeo hacer ✦</div>
+  </div>
+
+  <div class="ticker">
+    <span class="ticker-inner">
+      &nbsp;&nbsp;SOFTWARE &nbsp;·&nbsp; REDES &nbsp;·&nbsp; CLOUD &nbsp;·&nbsp; SEGURIDAD &nbsp;·&nbsp; BASES DE DATOS &nbsp;·&nbsp; PROGRAMACIÓN &nbsp;·&nbsp; INFRAESTRUCTURA &nbsp;·&nbsp; SOFTWARE &nbsp;·&nbsp; REDES &nbsp;·&nbsp; CLOUD &nbsp;·&nbsp; SEGURIDAD &nbsp;·&nbsp; BASES DE DATOS &nbsp;·&nbsp; PROGRAMACIÓN &nbsp;·&nbsp; INFRAESTRUCTURA &nbsp;·&nbsp;
+    </span>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-num">01 —</span>
+      <span class="sec-title">¿Qué es?</span>
+    </div>
+    <p>Busqué en tres fuentes distintas y esta es mi propia definición:</p>
+    <div class="sticky">
+      Una ingeniera informática crea y mantiene sistemas digitales — trabaja con software, redes, datos, seguridad y cloud para que la tecnología funcione y ayude a las personas.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-num">02 —</span>
+      <span class="sec-title">¿Dónde trabajan?</span>
+    </div>
+    <div class="tags">
+      <span class="tag">empresas de tecnología</span>
+      <span class="tag">hospitales</span>
+      <span class="tag">bancos</span>
+      <span class="tag">escuelas</span>
+      <span class="tag">desde casa</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-num">03 —</span>
+      <span class="sec-title">Habilidades</span>
+    </div>
+    <div class="skills-grid">
+      <div class="skill">Lógica<small>pensar paso a paso</small></div>
+      <div class="skill">Creativa<small>buscar soluciones</small></div>
+      <div class="skill">Organizada<small>gestionar proyectos</small></div>
+      <div class="skill">Paciente<small>cuando hay bugs</small></div>
+      <div class="skill">Responsable<small>cumplir deadlines</small></div>
+      <div class="skill">Curiosa<small>siempre aprendiendo</small></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-num">04 —</span>
+      <span class="sec-title">Formación</span>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="step-n">1</div><p>Bachillerato con matemáticas e informática</p></div>
+      <div class="step"><div class="step-n">2</div><p>Grado en <strong style="color:#e8e8f0;">Ingeniería Informática</strong> en la universidad</p></div>
+      <div class="step"><div class="step-n">3</div><p>Aprender: software, redes, bases de datos, seguridad y cloud</p></div>
+      <div class="step"><div class="step-n">4</div><p>Prácticas + proyectos propios</p></div>
+      <div class="step"><div class="step-n">5</div><p>Seguir aprendiendo siempre — la tech no para</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-num">05 —</span>
+      <span class="sec-title">Mi inspiración</span>
+    </div>
+    <p>Me interesa esta profesión porque me gusta resolver problemas, trabajar con código y ayudar a otros. Pero también hay algo más personal:</p>
+    <div class="quote">
+      Mi mamá programa para hospitales — crea bases de datos donde se guardan síntomas de pacientes, y esa información se comparte en hospitales de todo el país. Mis dos padres estudiaron ingeniería informática. Verlo desde pequeña me mostró que la tecnología puede cambiar vidas de verdad.
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="sec-head">
+      <span class="sec-num">06 —</span>
+      <span class="sec-title">Mi futuro</span>
+    </div>
+    <div class="future-box">
+      En el futuro, <span class="v">trabajaré</span> como ingeniera informática. <span class="v">Diseñaré</span> y <span class="v">mejoraré</span> sistemas con software, datos, redes y cloud. <span class="v">Resolveré</span> problemas y <span class="v">ayudaré</span> a las personas a través de la tecnología. También <span class="v">seguiré aprendiendo</span> para ser cada vez mejor.
+    </div>
+  </div>
+
+  <div class="footer">
+    <span>Kl. 10 · mi futuro profesional</span>
+    <span>ingeniera informática ✦</span>
+  </div>
+
+</div>
